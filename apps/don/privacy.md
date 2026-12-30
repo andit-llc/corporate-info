@@ -12,22 +12,25 @@ show_tile: false
 **アプリ名:** ドン（Don）
 **提供者:** 合同会社andIT
 **制定日:** 2026年7月31日
-**改定日:** 2026年12月26日（バージョン1.2から、匿名の利用状況をGoogle アナリティクスへ送信するようになったため、第1・4・5・6節を改定）
+**改定日:** 2026年12月30日（バージョン1.3から、作品をあなた自身の iCloud で同期できるようになったため、第1・2・4節を改定）
+
+（前回の改定: 2026年12月26日。バージョン1.2から、匿名の利用状況をGoogle アナリティクスへ送信するようになったため、第1・4・5・6節を改定）
 
 合同会社andIT（以下「当社」）は、iOSアプリ「ドン」（以下「本アプリ」）におけるユーザーの情報の取り扱いについて、以下のとおりプライバシーポリシーを定めます。
 
 ### 1. データの収集
 
-**本アプリが外部へ送信するのは、第5節に定める匿名の利用状況だけです。**
+**本アプリが当社や第三者へ送信するのは、第5節に定める匿名の利用状況だけです。**
 
-- 読み込んだ画像・入力した文字・作成した作品が、当社のサーバーを含む外部に送信されることは一切ありません。
+- 読み込んだ画像・入力した文字・作成した作品が、当社のサーバーや第三者に送信されることは一切ありません（iCloud 同期については第2節）。
 - 本アプリはアカウント登録を必要とせず、氏名・メールアドレスなど個人を識別する情報を収集しません。
 - App Storeのプライバシーラベルでは、「製品の操作」「購入履歴」「デバイスID」の3種を、**ユーザーに関連付けられない・トラッキングに使用しない・目的はアナリティクス**として申告しています。
 
 ### 2. 処理の場所
 
 - 吹き出しの生成・縦組みの組版・擬音の描画・トーンの生成・画像の書き出しは、**すべてお使いの端末内で処理されます**。画像処理のために外部のサーバーやAIサービスを利用することはありません。
-- 作品は端末内にのみ保存され、アプリを削除すると消去されます。
+- 作品は端末内に保存されます。設定の「iCloud で同期」がオン（初期設定）のときは、同じ Apple アカウントのほかの端末で使えるよう、**あなた自身の iCloud（Apple が提供する、あなただけが読める領域）**にも保存されます。当社は iCloud に保存された作品を読み取れません。
+- 同期は設定の「iCloud で同期」からいつでもオフにできます。オフにしても端末の作品は消えません。iCloud に保存された作品は、iOS の「設定」>［あなたの名前］> iCloud >「ストレージを管理」から削除できます。
 
 ### 3. 写真へのアクセス
 
@@ -36,10 +39,11 @@ show_tile: false
 
 ### 4. 通信が発生する場合
 
-本アプリは自社のサーバーを持ちません。通信が発生するのは次の2つだけです。
+本アプリは自社のサーバーを持ちません。通信が発生するのは次の3つだけです。
 
 - App内課金の購入・復元処理（Apple / App Store経由）
 - 匿名の利用状況の送信（Google アナリティクス宛て。第5節。設定でオフにできます）
+- 作品の iCloud 同期（Apple の iCloud 宛て。あなた自身の領域だけ。第2節。設定でオフにできます）
 
 素材はすべてアプリに同梱されており、素材のダウンロードのための通信は発生しません。
 
@@ -114,9 +118,9 @@ show_tile: false
 
 ## Privacy Policy (English)
 
-**Effective:** July 31, 2026 / **Revised:** December 26, 2026 (from version 1.2, anonymous usage data is sent to Google Analytics)
+**Effective:** July 31, 2026 / **Revised:** December 30, 2026 (from version 1.3, artwork can be synced through your own iCloud; previously revised December 26, 2026, when anonymous usage data began to be sent to Google Analytics)
 
-All image processing in Don — speech balloon generation, vertical Japanese typesetting, sound-effect rendering, screentone generation, and export — is performed entirely on your device. No image, text, or artwork is ever transmitted to our servers or any third party. Photos are provided one at a time through Apple's photo picker; the app never reads your photo library.
+All image processing in Don — speech balloon generation, vertical Japanese typesetting, sound-effect rendering, screentone generation, and export — is performed entirely on your device. No image, text, or artwork is ever transmitted to our servers or any third party. If "iCloud で同期" (iCloud sync) is on (the default), your artwork is also stored in your own private iCloud storage so you can use it on your other devices signed in to the same Apple Account; we cannot access it. You can turn sync off in the app's Settings (your artwork stays on the device), and delete the stored data from iOS Settings > [your name] > iCloud > Manage Storage. Photos are provided one at a time through Apple's photo picker; the app never reads your photo library.
 
 **Usage data.** To improve the app, Don sends anonymous usage data to Google Analytics (Google LLC): app launches, starting an edit, exports and their format (transparency, full resolution, watermark), which kinds of features were used, what led to the PRO screen and which plan type was purchased, the app version, a random identifier created on the device (deleted when the app is deleted; not an advertising or hardware identifier), and timestamps. Images, text, artwork content, template names, which materials or colors were used, purchase amounts, receipts, location, device name, and advertising identifiers are never sent. The data is used only to improve the app — not for advertising, not combined with other data, and not to identify individuals; Google Analytics advertising features and Google signals are disabled. Data is retained for 14 months. You can stop sending at any time with the "計測データの送信" (usage data) switch in the app's Settings; turning it off also deletes unsent records and the identifier. In the EU, EEA, UK, and Switzerland, the app asks for permission on first launch and sends data only if you allow it. Google's privacy policy: [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
